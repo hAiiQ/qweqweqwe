@@ -1,0 +1,36 @@
+{
+  "name": "birthday-surprise",
+  "version": "1.0.0",
+  "description": "Eine Geburtstags-Überraschungsseite mit Countdown, Musik und animierten GIFs",
+  "main": "index.html",
+  "scripts": {
+    "start": "serve -s . -l 3000",
+    "build": "echo 'Keine Build-Schritte erforderlich für statische Website'",
+    "dev": "serve -s . -l 3000"
+  },
+  "keywords": [
+    "birthday",
+    "geburtstag",
+    "party",
+    "countdown",
+    "celebration"
+  ],
+  "author": "Birthday Friend",
+  "license": "MIT",
+  "devDependencies": {
+    "serve": "^14.0.0"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/birthday-surprise"
+  },
+  "homepage": "https://birthday-surprise.onrender.com",
+  "deployConfig": {
+    "buildCommand": "echo 'Keine Build-Schritte erforderlich'",
+    "publishDirectory": ".",
+    "staticSite": true
+  }
+}

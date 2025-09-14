@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🎉 Geburtstags-Überraschung! 🎉</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Countdown Section -->
+        <div class="countdown-section">
+            <h1 class="title">🎂 Joel stinkt ein bisschen, aber er hat bald Geburtstag! 🎂</h1>
+            <div class="countdown-display">
+                <span id="countdown">Lädt...</span>
+            </div>
+            <p class="countdown-text">bis zum Geburtstag! 🎂</p>
+        </div>
+
+        <!-- Party Section (hidden initially) -->
+        <div class="party-section" id="partySection" style="display: none;">
+            <h1 class="party-title">🎉 HAPPY BIRTHDAY! 🎉</h1>
+            <div class="gif-container" id="gifContainer">
+                <!-- GIFs werden hier dynamisch hinzugefügt -->
+            </div>
+        </div>
+
+        <!-- Audio Element -->
+        <audio id="birthdayMusic" preload="auto">
+            <source src="gifs/musik.mp3" type="audio/mpeg">
+            Dein Browser unterstützt das Audio-Element nicht.
+        </audio>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
